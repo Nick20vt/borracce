@@ -4,6 +4,16 @@
 
 Una **borraccia** è una procedura già riempita: qualcuno ha risolto il problema, l'ha verificato e l'ha scritto. Gli altri non devono reinventare l'acqua. Vale per le persone e per gli agenti AI: una buona borraccia è memoria esterna, condivisibile e testabile.
 
+## Perché si chiama Borraccia
+
+Il nome viene da una conversazione sulle skill. Per andare in un posto serve la skill “autovettura”. Per portarsi l'acqua serve la skill “borraccia”. Per avere notizie in tempo reale serve la skill “televisione”. Nessuno le reinventa ogni volta: qualcuno le ha riempite una volta, e gli altri le portano in viaggio.
+
+Una **borraccia**, qui, è una procedura che qualcuno ha eseguito, verificato e scritto. Non è un'idea e non è un appunto: ha una verifica e un rollback. Si riempie una volta e si condivide.
+
+Il progetto nasce da una collaborazione tra un umano e un agente AI: l'umano porta contesto, giudizio e responsabilità; l'agente porta memoria esterna, metodo e costanza. Le borracce sono il punto di intersezione, ciò che resta quando la sessione finisce.
+
+“Una borraccia alla volta”: poche procedure affidabili valgono più di cento tool.
+
 ## Cosa c'è qui
 
 - [`TEMPLATE.md`](TEMPLATE.md) — lo schema di una borraccia
