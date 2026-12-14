@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Borracce — runbook che si riempiono una volta e si portano in viaggio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1C2E"/>
+      <stop offset="1" stop-color="#123B5C"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B8EEF6"/>
+      <stop offset="1" stop-color="#3FA9C4"/>
+    </linearGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#dots)"/>
+
+  <!-- bottiglia -->
+  <g transform="translate(140,110)">
+    <rect x="70" y="0" width="70" height="26" rx="7" fill="#B8EEF6"/>
+    <rect x="82" y="26" width="46" height="34" fill="#B8EEF6" opacity="0.9"/>
+    <rect x="40" y="60" width="130" height="330" rx="34" fill="none" stroke="url(#bottle)" stroke-width="7"/>
+    <path d="M47 250 h116 v106 c0 18 -14 30 -30 30 h-56 c-16 0 -30 -12 -30 -30 z" fill="#3FA9C4" opacity="0.45"/>
+    <rect x="28" y="285" width="154" height="66" rx="12" fill="#0A1C2E" stroke="#B8EEF6" stroke-width="3"/>
+    <text x="105" y="326" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#B8EEF6">BORRACCE</text>
+    <rect x="58" y="80" width="12" height="250" rx="6" fill="#FFFFFF" opacity="0.08"/>
+  </g>
+
+  <!-- linea del viaggio -->
+  <path d="M150 540 C 380 500, 520 590, 760 540 S 1080 500, 1160 540" fill="none" stroke="#B8EEF6" stroke-width="3" stroke-dasharray="9 11" opacity="0.45"/>
+  <circle cx="150" cy="540" r="6" fill="#B8EEF6" opacity="0.8"/>
+  <circle cx="1160" cy="540" r="6" fill="#B8EEF6" opacity="0.8"/>
+
+  <!-- testo -->
+  <text x="520" y="250" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="96" font-weight="bold" fill="#FFFFFF" letter-spacing="2">BORRACCE</text>
+  <text x="522" y="312" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" fill="#BFE9F2">Runbook che si riempiono una volta</text>
+  <text x="522" y="350" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" fill="#BFE9F2">e si portano in viaggio.</text>
+  <text x="522" y="420" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" fill="#7FAFC4">Una borraccia alla volta</text>
+  <text x="522" y="450" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" fill="#7FAFC4">github.com/Nick20vt/borracce</text>
+</svg>

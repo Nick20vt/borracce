@@ -1,5 +1,9 @@
 # Borracce
 
+**Italiano** · [English](README.en.md)
+
+![Borracce](assets/cover.svg)
+
 > Runbook che si riempiono una volta e si portano in viaggio.
 
 Una **borraccia** è una procedura già riempita: qualcuno ha risolto il problema, l'ha verificato e l'ha scritto. Gli altri non devono reinventare l'acqua. Vale per le persone e per gli agenti AI: una buona borraccia è memoria esterna, condivisibile e testabile.
